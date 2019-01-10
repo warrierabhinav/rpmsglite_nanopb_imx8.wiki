@@ -5,7 +5,7 @@ This whole stack overview's as the following below and this was developed by me 
 [Nymble - The future of eating is at home ](http://www.nymble.in/)
 
 
-![](https://drive.google.com/file/d/1C2ydfyGErcCUOhmP9-F74zPKZ2fP-V7V/view?usp=sharing)
+![](https://www.dropbox.com/s/5107o5z9owd7585/HighLevelDesignRpmsglitenanopbstack%20%282%29.jpg?dl=0)
 
 
 This stack basically comprises of two things 
