@@ -8,8 +8,6 @@ This whole stack overview's as the following below and this was developed by me 
 ![](https://drive.google.com/file/d/1C2ydfyGErcCUOhmP9-F74zPKZ2fP-V7V/view?usp=sharing)
 
 
-
-
 This stack basically comprises of two things 
 
 
