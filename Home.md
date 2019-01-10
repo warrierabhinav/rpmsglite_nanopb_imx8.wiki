@@ -5,14 +5,20 @@ This whole stack overview's as the following below and this was developed by me 
 [Nymble - The future of eating is at home ](http://www.nymble.in/)
 
 
-![](https://drive.google.com/file/d/1dg25AND8E4XI9qJSKAMyPjqb49v-RAQv/view?usp=sharing)
+![](https://drive.google.com/file/d/1C2ydfyGErcCUOhmP9-F74zPKZ2fP-V7V/view?usp=sharing)
 
 
 
 
 This stack basically comprises of two things 
+
+
 1)rpmsg lite bare-metal implementation using statically allocated memory for the imx8 Nitrogen8m Board
+
+
 2)NanoPb (smaller footprint of protocol buffers for mcu's )
+
+
 
 **Nanopb - Protocol Buffers for Embedded Systems**
 
