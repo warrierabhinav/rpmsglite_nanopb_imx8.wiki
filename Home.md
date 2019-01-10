@@ -5,7 +5,7 @@ This whole stack overview's as the following below and this was developed by me 
 [Nymble - The future of eating is at home ](http://www.nymble.in/)
 
 
-![](https://www.dropbox.com/s/5107o5z9owd7585/HighLevelDesignRpmsglitenanopbstack%20%282%29.jpg?dl=0)
+![](https://github.com/warrierabhinav/rpmsglite_nanopb_imx8/blob/master/boards/Nitrogen8m/rpmsglite_application/rpmsgliteprotobuff_main/images/HighLevelDesignRpmsglitenanopbstack%20(2).jpg)
 
 
 This stack basically comprises of two things 
